@@ -1,8 +1,8 @@
-##File Compression Tool using Huffman Encoding
+## File Compression Tool using Huffman Encoding
 
 A lossless file compression tool built in C++ that compresses text files using the Huffman Encoding algorithm. Achieving an 100% accurate reconstruction of the original file.
 
-#How It Works
+# How It Works
 
 Input File (test.txt)
         ↓
@@ -20,7 +20,7 @@ decompressed.txt (100% accurate)
 
 The core idea: characters that appear more frequently are assigned shorter binary codes, and characters that appear less frequently are assigned longer binary codes — minimizing the total number of bits needed to represent the file.
 
-#Features
+# Features
 
 Frequency analysis of input file characters
 Min-Heap based Huffman Tree construction
@@ -29,7 +29,7 @@ Lossless encoding and decoding pipeline
 Compression statistics display (original size, compressed size, ratio)
 100% accurate file reconstruction verified automatically
 
-#Project Structure
+# Project Structure
 
 ├── main.cpp        ← Entry point: runs the full encode-decode pipeline
 ├── huffman.h       ← Core logic: tree node, Min-Heap, encode, decode
@@ -37,7 +37,7 @@ Compression statistics display (original size, compressed size, ratio)
 ├── compressed.txt  ← Output: encoded binary string
 └── decompressed.txt← Output: reconstructed original file
 
-Getting Started
+# Getting Started
 
 Prerequisites
 
@@ -49,7 +49,7 @@ bash:
 g++ -o huffman main.cpp
 ./huffman
 
-Sample Output
+# Sample Output
 
 Character Frequencies:
 a: 5
